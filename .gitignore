@@ -1,0 +1,9 @@
+# .gitignore (Java / Maven)
+target/
+*.log
+.idea/
+.vscode/
+*.class
+*.jar
+/.settings
+/.mvn/wrapper/maven-wrapper.jar
