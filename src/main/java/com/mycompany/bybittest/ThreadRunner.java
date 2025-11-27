@@ -91,19 +91,5 @@ class ThreadRunner implements Runnable {
             catch (InterruptedException ignored) { scheduler.shutdownNow(); }
         }));
         
-        
-    List<Kline>kline30 = market.getKlines(pair.getSymbol(), MarketInterval.HALF_HOURLY);
-
-                
-        try
-        {
-            strategy1.evaluate(pair, kline30, riskPerTradeUsd, 30);
-        } catch (InterruptedException ex)
-        {
-            System.getLogger(ThreadRunner.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
-        } catch (IOException ex)
-        {
-            System.getLogger(ThreadRunner.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
-        }
     }
 }

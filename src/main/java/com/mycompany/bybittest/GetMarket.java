@@ -22,14 +22,14 @@ public class GetMarket {
     
     public List<Kline> getKlines(String symbol, MarketInterval timeframe) 
     {
-        ZonedDateTime zdt = ZonedDateTime.of(2025, 11, 27, 12, 00, 0, 0, ZoneId.of("UTC"));
-        long endMillis = zdt.toInstant().toEpochMilli();
+//        ZonedDateTime zdt = ZonedDateTime.of(2025, 11, 27, 12, 00, 0, 0, ZoneId.of("UTC"));
+//        long endMillis = zdt.toInstant().toEpochMilli();
         
         var client = BybitApiClientFactory.newInstance().newMarketDataRestClient(); // sync client
         var marketKLineRequest = MarketDataRequest.builder()
             .category(CategoryType.LINEAR)
             .symbol(symbol)
-            .end(endMillis)
+            //.end(endMillis)
             .marketInterval(timeframe)
             .limit(1000)
             .build();
